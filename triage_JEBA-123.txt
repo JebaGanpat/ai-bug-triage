@@ -1,0 +1,30 @@
+
+==================================================
+Date: 23/05/2026 01:07:25
+
+==================================================
+BUG REPORT:
+Users are reporting that the login button on the web portal does not respond when clicked on Safari browsers. The issue started after the release on 15 May. Chrome and Firefox work fine. Affects approximately 30% of our client base.
+
+TRIAGE RESULT:
+SEVERITY: High  
+ROOT CAUSE: The issue is likely due to a compatibility problem with Safari that was introduced in the latest release on 15 May.  
+INVESTIGATION STEPS:  
+1. Review the release notes from the 15 May update for any changes specifically affecting Safari compatibility.  
+2. Replicate the issue by testing the login button on various versions of Safari.  
+3. Check the browser console for any JavaScript errors that may indicate the cause of the non-responsiveness in Safari.
+
+==================================================
+Date: 23/05/2026 01:08:02
+
+==================================================
+BUG REPORT:
+Users are reporting that the login button on the web portal does not respond when clicked on Safari browsers. The issue started after the release on 15 May. Chrome and Firefox work fine. Affects approximately 30% of our client base.
+
+TRIAGE RESULT:
+SEVERITY: High  
+ROOT CAUSE: The issue is likely caused by a compatibility problem with Safari browsers introduced in the release on 15 May.  
+INVESTIGATION STEPS:  
+1. Verify the browser compatibility for the login button functionality in Safari.  
+2. Review the code changes made during the release on 15 May for potential issues affecting Safari.  
+3. Test the login button on different versions of Safari to reproduce the issue and gather more data.  
